@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 128" width="430" height="128" role="img" aria-label="Thanks for reading the code.">
+<style>
+text{font:13px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;fill:#e6edf3;white-space:pre}
+.small{font-size:12px}.big{font-size:17px}.strong{font-weight:700}.mid{text-anchor:middle}.end{text-anchor:end}
+.muted{fill:#8b98a5}.green{fill:#34d399}.amber{fill:#fbbf24}.on{fill:#04130c;font-weight:700}
+.line{stroke:#2a3440;stroke-width:1.5;fill:none}.panel{fill:#11181f;stroke:#2a3440}
+.cursor{fill:#34d399;animation:blink 1.1s steps(1) 8}@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="429" height="127" rx="16" fill="#0d1117" stroke="#2a3440"/>
+<text x="24" y="36" class="green">engakhattab</text><text x="112" y="36" class="muted">~ $</text><text x="146" y="36">git log -1 --format=%s</text><text x="24" y="62" class="strong">thanks for reading the code</text><text x="24" y="88" class="green">engakhattab</text><text x="112" y="88" class="muted">~ $</text><text x="146" y="88">exit 0</text><rect x="200" y="76" width="8" height="15" class="cursor"/><text x="24" y="112" class="muted small">open to full-stack and back-end roles</text>
+</svg>
